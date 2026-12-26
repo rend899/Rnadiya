@@ -1,0 +1,238 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: radial-gradient(
+        ellipse at top,
+        #432036,
+        #1c101e 55%,
+        #100b14
+    );
+    color: #ffe5ef;
+    text-align: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Halaman pembuka */
+
+#intro {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(
+        circle,
+        #422039,
+        #160d1b
+    );
+    overflow: hidden;
+    transition: opacity 1s ease;
+}
+
+#intro.exit {
+    opacity: 0;
+    pointer-events: none;
+}
+
+#particles {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+#start {
+    position: relative;
+    z-index: 2;
+    background: transparent;
+    border: none;
+    color: #ffd0e1;
+    cursor: pointer;
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+.start-heart {
+    display: block;
+    font-size: 85px;
+    color: #ff85b4;
+    text-shadow: 0 0 25px #ff579b;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+/* Kelopak dan hati */
+
+.particle {
+    position: absolute;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    will-change: transform, opacity;
+    text-shadow: 0 0 12px #ff76ac;
+}
+
+#intro.assemble .particle {
+    text-shadow:
+        0 0 10px #ff77ad,
+        0 0 25px #ff478b;
+}
+
+/* Halaman kenangan */
+
+#memories {
+    max-width: 700px;
+    margin: auto;
+    padding: 65px 16px 45px;
+    animation: reveal 1.5s ease both;
+}
+
+.subtitle {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #ff9fc2;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 9vw, 60px);
+    color: #ffc1d8;
+    margin: 15px 0 35px;
+    text-shadow: 0 0 25px #ff579455;
+}
+
+/* Polaroid */
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 25px 0 40px;
+}
+
+.polaroid {
+    width: 31%;
+    background: #fff5f8;
+    padding: 6px 6px 12px;
+    border-radius: 4px;
+    color: #713d53;
+    box-shadow: 0 6px 20px #0005;
+    transform: rotate(-5deg);
+}
+
+.polaroid:nth-child(2) {
+    transform: translateY(-12px) rotate(2deg);
+}
+
+.polaroid:nth-child(3) {
+    transform: rotate(5deg);
+}
+
+.polaroid img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    display: block;
+    border-radius: 3px;
+}
+
+.polaroid p {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: clamp(10px, 2.8vw, 15px);
+    margin-top: 8px;
+}
+
+/* Tanggal */
+
+.date-box {
+    margin: 25px auto;
+}
+
+#anniversary {
+    font-family: Georgia, serif;
+    font-size: clamp(23px, 5vw, 32px);
+    color: #ffd1e2;
+    margin-top: 12px;
+}
+
+/* Surat */
+
+.letter-box {
+    max-width: 400px;
+    margin: 30px auto 0;
+    padding: 20px;
+    background: #ffffff0b;
+    border: 1px solid #ff9fc244;
+    border-radius: 20px;
+}
+
+#open-letter {
+    background: #ff9fc2;
+    color: #4b2033;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 22px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#letter {
+    margin-top: 18px;
+    background: #fff0f5;
+    color: #603448;
+    padding: 22px;
+    border-radius: 15px;
+    text-align: left;
+    line-height: 1.7;
+    animation: reveal 0.6s ease;
+}
+
+#letter h3 {
+    color: #a33e66;
+    font-family: Georgia, serif;
+}
+
+#letter p {
+    margin-top: 12px;
+    font-size: 15px;
+}
+
+.signature {
+    text-align: right;
+    font-style: italic;
+}
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

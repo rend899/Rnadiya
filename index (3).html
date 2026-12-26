@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Our Memories ♡</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Halaman pembuka -->
+    <div id="intro">
+        <div id="particles"></div>
+
+        <button id="start" type="button">
+            <span class="start-heart">♡</span>
+            <span>Tap to open our memories</span>
+        </button>
+    </div>
+
+    <!-- Halaman kenangan -->
+    <main id="memories" hidden>
+
+        <p class="subtitle">OUR LOVE STORY</p>
+        <h1>Rendi & Nadia ♡</h1>
+
+        <!-- Tiga foto -->
+        <div class="gallery">
+            <div class="polaroid">
+                <img src="W.jpg" alt="Kenangan 1">
+                <p>Our moment ♡</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="E.jpg" alt="Kenangan 2">
+                <p>Sweet memories</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="G.jpg" alt="Kenangan 3">
+                <p>Always us</p>
+            </div>
+        </div>
+
+        <!-- Hari dan tanggal jadian -->
+        <section class="date-box">
+            <p class="subtitle">THE DAY WE BECAME US</p>
+            <h2 id="anniversary"></h2>
+        </section>
+
+        <!-- Kotak surat kecil -->
+        <section class="letter-box">
+            <button id="open-letter" type="button"
+                    aria-expanded="false"
+                    aria-controls="letter">
+                💌 Buka surat kecil
+            </button>
+
+            <div id="letter" hidden>
+                <h3>Untuk kamu ♡</h3>
+
+                <p>
+                    Aku minta maaf atas sikap dan
+                    perkataanku yang bikin
+                    kamu sedih.
+                </p>
+
+                <p>
+                    Aku sadar aku masih banyak
+                    kurangnya. Aku mau belajar buat
+                    lebih ngerti kamu dan memperbaiki
+                    sikapku.
+                </p>
+
+                <p>
+                    Aku nggak mau maksa kamu buat
+                    langsung baik-baik aja. Aku cuma
+                    pengen kamu tahu kalau aku peduli
+                    sama kamu aku sayang sama kmu
+                    
+                </p>
+
+                <p class="signature">Dari aku ♡</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
